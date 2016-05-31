@@ -7,9 +7,9 @@ When we're done parsing it, we return this javascript object, that can then be h
 Javascript object with:
 
 * Keys are docker images to use
-* Value is an array of the modules that use that key
+* Value is a boolean that represents that we have that key. It's kind of redundant.
 
 ```javascript
-{  mongo : [mongo, mongoose],
-  redis: [redis], }
+{  mongo : true,
+  redis: true, }
 ```
